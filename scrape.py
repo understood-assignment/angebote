@@ -185,6 +185,9 @@ def aldi_seite(html, diag):
             alt = zahl(durchgestrichen)
         if alt is not None and preis is not None and alt <= preis:
             alt = None
+        if alt is None and el.select_one('[data-testid="tag-cross-price"]') and len(diag["aktions_html"]) < 6:
+            ps = el.select_one('[data-testid="price-section"]')
+            diag["aktions_html"].append("OHNE erkannten Altpreis: " + html_auszug(ps or el, 1200))
         aktionstexte = []
         for tid in ("tag-promo-label",) + (("tag-cross-price-label",) if alt is None else ()):
             t_ = txt(tid)
