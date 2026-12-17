@@ -180,7 +180,7 @@ def aldi_seite(html, diag):
             if rabatt is None and t & ALDI_RABATT and not e.find(True):
                 rabatt = zahl(e.get_text(" "))
         # bekannte Felder aus dem Bericht: tag-cross-price(-strike-label), tag-promo-label
-        durchgestrichen = txt("tag-cross-price-strike-label")
+        durchgestrichen = txt("tag-cross-price-strike-label") or txt("tag-cross-price-label")
         if alt is None and durchgestrichen:
             alt = zahl(durchgestrichen)
         if alt is not None and preis is not None and alt <= preis:
@@ -210,8 +210,9 @@ def aldi_seite(html, diag):
 
         if preis is None:
             diag["ohne_preis"] += 1
-            if len(diag["ohne_preis_html"]) < 1:
-                diag["ohne_preis_html"].append(html_auszug(el, 1500))
+            if len(diag["ohne_preis_html"]) < 3:
+                ps = el.select_one('[data-testid="product-tile-content"]')
+                diag["ohne_preis_html"].append(html_auszug(ps or el, 2000))
         ergebnis.append(
             angebot(
                 "Aldi",
