@@ -66,10 +66,11 @@
 <header>
   <div class="zeile">
     <h1>🛒 Angebote</h1>
-    <input id="suche" type="search" placeholder="Suchen, z. B. butter, kaffee …" autocomplete="off" aria-label="Suche">
+    <input id="suche" type="search" placeholder="Suchen, z. B. Butter, Kaffee …" autocomplete="off" aria-label="Suche">
     <button id="listebtn" class="liste" type="button">Merkliste (<span id="anzahl">0</span>)</button>
   </div>
   <div class="zeile" id="maerkte"></div>
+  <div class="zeile"><button id="sammy" type="button" aria-pressed="false">🐱 Sammy</button></div>
   <div class="zeile">
     <div id="zeitraum" role="group" aria-label="Zeitraum"></div>
     <select id="sortierung" aria-label="Sortierung">
@@ -315,6 +316,13 @@ function start() {
   MAERKTE.forEach(function (m) { state.markt[m] = true; });
   document.getElementById("suche").addEventListener("input", function (e) { state.q = e.target.value; zeichneRaster(); });
   document.getElementById("sortierung").addEventListener("change", function (e) { state.sort = e.target.value; zeichneRaster(); });
+  var sammy = document.getElementById("sammy"), suche = document.getElementById("suche");
+  sammy.onclick = function () {
+    var an = sammy.getAttribute("aria-pressed") !== "true";
+    suche.value = an ? "Katze" : ""; state.q = suche.value;
+    sammy.setAttribute("aria-pressed", an ? "true" : "false"); zeichneRaster();
+  };
+  suche.addEventListener("input", function () { sammy.setAttribute("aria-pressed", "false"); });
   var dlg = document.getElementById("dlg");
   document.getElementById("listebtn").onclick = function () { zeichneListe(); dlg.showModal(); };
   document.getElementById("zu").onclick = function () { dlg.close(); };
