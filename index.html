@@ -196,11 +196,11 @@ function zeichneListe() {
 }
 
 /* ---------- Anzeige ---------- */
-function gefiltert() {
+function gefiltert(alleMaerkte) {
   var passt = fenster(state.zeit);
   var woerter = faltung(state.q).split(/\s+/).filter(Boolean);
   var liste = state.daten.angebote.filter(function (a) {
-    if (!state.markt[a.markt]) return false;
+    if (!alleMaerkte && !state.markt[a.markt]) return false;
     if (!passt(a)) return false;
     if (woerter.length) {
       var heu = faltung([a.name, a.info, a.beschr, a.kat].join(" "));
@@ -259,7 +259,16 @@ function karte(a) {
   k.appendChild(unten);
   return k;
 }
+function zeichneMarktzahlen() {
+  var z = {};
+  gefiltert(true).forEach(function (a) { z[a.markt] = (z[a.markt] || 0) + 1; });
+  MAERKTE.forEach(function (m) {
+    var b = document.getElementById("chip-" + m);
+    if (b) b.textContent = m + " (" + (z[m] || 0) + ")";
+  });
+}
 function zeichneRaster() {
+  zeichneMarktzahlen();
   var raster = document.getElementById("raster");
   var liste = gefiltert();
   raster.textContent = "";
@@ -276,9 +285,8 @@ function zeichneAlles() {
 function zeichneFilter() {
   var m = document.getElementById("maerkte"); m.textContent = "";
   MAERKTE.forEach(function (name) {
-    var info = state.daten.maerkte[name] || {};
-    var b = el("button", null, name + (info.anzahl != null ? " (" + info.anzahl + ")" : ""));
-    b.type = "button"; b.setAttribute("aria-pressed", state.markt[name] ? "true" : "false");
+    var b = el("button", null, name);
+    b.id = "chip-" + name; b.type = "button"; b.setAttribute("aria-pressed", state.markt[name] ? "true" : "false");
     b.onclick = function () { state.markt[name] = !state.markt[name]; b.setAttribute("aria-pressed", state.markt[name] ? "true" : "false"); zeichneRaster(); };
     m.appendChild(b);
   });
