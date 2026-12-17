@@ -1,4 +1,4 @@
-# Bericht vom 17.12.2026 12:57
+# Bericht vom 17.12.2026 13:10
 
 ## Aldi
 Aktuelle Woche: 257 Kacheln
@@ -14,6 +14,10 @@ Beispiele mit Alt-Preis / ohne Preis:
 - {"markt": "Aldi", "name": "Raclette-Platte vom Rind", "info": "400-g-Packung", "beschr": null, "preis": null, "alt": null, "grund": null, "hinweis": null, "kat": "Frische-Aktion: Fleisch, Fisch & Gebäck", "von": "2026-12-17", "bis": "2026-12-19", "bild": "https://s7g10.scene7.com/is/image/aldinord/1034904_53_2026_rindraclette_ps_on_301126_160031?bfc=on&wid=240&fmt=webp-alpha", "link": "https://www.aldi-nord.de/produkt/raclette-platte-vom-rind-1034904.html", "id": "dd5486b9e9"}
 Rohes HTML einer Kachel ohne Preis (zur Kontrolle):
 <div class="product-tile" data-testid="product-tile-grid-product-tile-5" role="link" tabindex="0"><div class="product-tile__image-section" data-testid="image-section"><img class="advanced-image product-tile__image-section__picture" data-nimg="fill" data-testid="image" decoding="async" loading="lazy" sizes="(min-width: 1440px) calc(25vw - 2rem), (min-width: 1024px) calc(33.33vw - 1.5rem), (min-width: 768px) calc(33.33vw - 1rem), 100vw" src="https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854?bfc=on&amp;wid=1440&amp;fmt=webp-alpha" srcset="https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854?bfc=on&amp;wid=360&amp;fmt=webp-alpha 360w, https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854?bfc=on&amp;wid=768&amp;fmt=webp-alpha 768w, https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854?bfc=on&amp;wid=1024&amp;fmt=webp-alpha 1024w, https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854?bfc=on&amp;wid=1440&amp;fmt=webp-alpha 1440w" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854","datePublished":"","description":"","name":""}</script><ul class="product-tile__image-section__flag" data-
+Rohes HTML eines Preisbereichs mit Aktionstext (zur Kontrolle):
+<div class="product-tile__content__lower__wrapper__price-section" data-testid="price-section"><div class="tag" data-testid="tag"><div class="tag__price" data-testid="tag-price"><div class="tag__promo" data-testid="tag-promo"><span class="tag__label label" data-testid="tag-promo-label" title="-28 %">-28 %</span></div><div class="tag__price-box" data-testid="tag-price-box"><div class="tag__current" data-testid="tag-current-price"><span class="tag__label tag__label--price" data-testid="tag-current-price-amount">1.99<sup>**</sup></span></div><div class="tag__cross-price" data-testid="tag-cross-price"><span class="tag__label strike-price" data-testid="tag-cross-price-label"><span>2.79</span></span></div></div></div><div class="tag__info" data-testid="tag-info"><span class="tag__marker tag__marker--salesunit" data-testid="tag-sales-unit">250-g-Schale</span><span class="tag__marker tag__marker--base-price" data-testid="tag-base-price">kg<!-- --> =<!-- --> <!-- -->7.96</span></div></div></div>
+Rohes HTML eines Preisbereichs mit Aktionstext (zur Kontrolle):
+<div class="product-tile__content__lower__wrapper__price-section" data-testid="price-section"><div class="tag" data-testid="tag"><div class="tag__price" data-testid="tag-price"><div class="tag__promo" data-testid="tag-promo"><span class="tag__label label" data-testid="tag-promo-label" title="-10 %">-10 %</span></div><div class="tag__price-box" data-testid="tag-price-box"><div class="tag__current" data-testid="tag-current-price"><span class="tag__label tag__label--price" data-testid="tag-current-price-amount">0.99<sup>**</sup></span></div><div class="tag__cross-price" data-testid="tag-cross-price"><span class="tag__label strike-price" data-testid="tag-cross-price-label"><span>1.11</span></span></div></div></div><div class="tag__info" data-testid="tag-info"><span class="tag__marker tag__marker--salesunit" data-testid="tag-sales-unit">500-g-Packung</span><span class="tag__marker tag__marker--base-price" data-testid="tag-base-price">kg<!-- --> =<!-- --> <!-- -->1.98</span></div></div></div>
 
 ## Lidl
 Prospekte gewaehlt: [('2026-12-14', '2026-12-19', 'aktionsprospekt-14-12-2026-19-12-2026-9921bf'), ('2026-12-21', '2026-12-26', 'aktionsprospekt-21-12-2026-26-12-2026-28cee3')]
@@ -39,7 +43,7 @@ Beispiele:
 
 ## WEZ
 Angebote gesamt: 248, ohne Preis: 4
-Mit zweitem Preis: 0
+Mit zweitem Preis: 44
 Zeitraeume: {('2026-12-14', '2026-12-19'): 248}
 Beispiele:
 - {"markt": "WEZ", "name": "Bauerngut Fleischsalat", "info": "fein abgeschmeckt und besonders lecker | 100g", "beschr": null, "preis": 0.99, "alt": null, "grund": null, "hinweis": null, "kat": "fleisch-und-wurst", "von": "2026-12-14", "bis": "2026-12-19", "bild": "https://wez.de/wp-content/uploads/angebote/149632.jpg", "link": "https://wez.de/angebote/", "id": "b6d059628a"}
