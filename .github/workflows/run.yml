@@ -1,0 +1,39 @@
+name: Skript ausfuehren
+
+on:
+  workflow_dispatch:
+    inputs:
+      skript:
+        description: "Name des Python-Skripts im Repository"
+        required: true
+        default: "probe3.py"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pakete installieren
+        run: pip install beautifulsoup4 pypdf
+
+      - name: Skript ausfuehren
+        env:
+          SKRIPT: ${{ inputs.skript }}
+        run: python "$SKRIPT"
+
+      - name: Ergebnis im Repository speichern
+        run: |
+          git config user.name "scrape-bot"
+          git config user.email "scrape-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Ergebnis von ${{ inputs.skript }}" || echo "Keine Aenderungen"
+          git pull --rebase
+          git push
