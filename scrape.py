@@ -180,9 +180,13 @@ def aldi_seite(html, diag):
             if rabatt is None and t & ALDI_RABATT and not e.find(True):
                 rabatt = zahl(e.get_text(" "))
         # bekannte Felder aus dem Bericht: tag-cross-price(-strike-label), tag-promo-label
-        durchgestrichen = txt("tag-cross-price-strike-label") or txt("tag-cross-price-label")
+        # Streichpreis steht in tag-cross-price-label; tag-cross-price-strike-label ist oft nur das Wort "UVP"
+        durchgestrichen = txt("tag-cross-price-label")
+        vorsatz = txt("tag-cross-price-strike-label")
         if alt is None and durchgestrichen:
             alt = zahl(durchgestrichen)
+        if alt is None and vorsatz:
+            alt = zahl(vorsatz)
         if alt is not None and preis is not None and alt <= preis:
             alt = None
         if alt is None and el.select_one('[data-testid="tag-cross-price"]') and len(diag["aktions_html"]) < 6:
@@ -193,6 +197,8 @@ def aldi_seite(html, diag):
             t_ = txt(tid)
             if t_ and t_ != durchgestrichen and t_ not in aktionstexte:
                 aktionstexte.append(t_)
+        if alt is not None and vorsatz and zahl(vorsatz) is None:
+            aktionstexte.append(vorsatz + "-Preis")  # z. B. "UVP-Preis": Streichpreis ist die Herstellerempfehlung
         if len(diag["aktions_html"]) < 2 and (aktionstexte or durchgestrichen):
             ps = el.select_one('[data-testid="price-section"]')
             diag["aktions_html"].append(html_auszug(ps or el, 1200))
