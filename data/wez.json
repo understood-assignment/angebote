@@ -1,0 +1,5306 @@
+{
+ "gueltig_von": "14.12.2026",
+ "gueltig_bis": "19.12.2026",
+ "angebote": [
+  {
+   "markt": "WEZ",
+   "id": "149632",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Fleischsalat",
+   "details": [
+    "fein abgeschmeckt und besonders lecker",
+    "100g"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/149632.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157910",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Weiße Bratwurst",
+   "details": [
+    "roh, nach schlesischer Art, SB-verpackt",
+    "500g  Packung"
+   ],
+   "preis": 3.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.49
+    }
+   ],
+   "grundpreis": "1kg=6.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157910.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "127549",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Gut & Günstig Schinkengulasch",
+   "details": [
+    "vom Schwein, SB-verpackt",
+    "500g  Packung"
+   ],
+   "preis": 3.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.79
+    }
+   ],
+   "grundpreis": "1kg=7.58",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/127549.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "134156",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Rinderhackfleisch",
+   "details": [
+    "vom Angus Rind",
+    "100g"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/134156.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "160534",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Frische Schweineschnitzel",
+   "details": [
+    "aus der Oberschale, ideal zum Kurzbraten",
+    "1000g"
+   ],
+   "preis": 6.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/160534.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "142705",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Wiesenhof Ofen-Genuss Bordelaise",
+   "details": [
+    "marinierte Hähnchenschenkel-Steaks, SB-verpackt",
+    "100g"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/142705.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166709",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Schmitz Hähnchenbrustfilet",
+   "details": [
+    "aus Hartum, natur oder mariniert, feiner Genuss, ideal zum Kurzbraten",
+    "100g"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166709.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "174326",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Schmitz Hähnchenflügel",
+   "details": [
+    "aus Hartum, natur oder gewürzt, knusprig vom Grill oder aus dem Backofen",
+    "1000g"
+   ],
+   "preis": 4.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/174326.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "160405",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Herzhafter  Premium Kochschinken",
+   "details": [
+    "zart und saftig",
+    "100g"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/160405.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157991",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Neuseeländisches  Hirschsteak,  -braten oder  -gulasch",
+   "details": [
+    "eine besonders magere und zarte Delikatesse, Spitzenqualität aus Neuseeland",
+    "100g"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157991.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175427",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Delikate Rinderzunge",
+   "details": [
+    "frisch oder gepökelt, besonders zart",
+    "1000g"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175427.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "106991",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Rinderbraten, -gulasch oder -rouladen Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "hochwertiges und zartes Rindfleisch",
+    "100g"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/106991.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173891",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Zarte Rinderrouladen Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "aus der Oberschale, große Scheiben, schön zart und mager",
+    "100g"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173891.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "160335",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Saftiges Rinderfilet",
+   "details": [
+    "besonders mager und wunderbar zart",
+    "100g"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/160335.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "174090",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Deftige Beinscheibe",
+   "details": [
+    "vom Rind, mit dem Markknochen, für eine  kräftige Bouillon",
+    "1000g"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/174090.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "117947",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Tafelspitz",
+   "details": [
+    "vom Angus Rind, besonders zart, ideal zum Kochen",
+    "100g"
+   ],
+   "preis": 2.19,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.19
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/117947.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158245",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Kasseler  Nackenbraten",
+   "details": [
+    "mit Knochen, im Stück oder in Scheiben",
+    "1000g"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158245.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175426",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Frische Lammkeule",
+   "details": [
+    "Spitzenqualität aus Neuseeland, der besondere Braten",
+    "100g"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175426.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "82502",
+   "kategorie": "fleisch-und-wurst",
+   "name": "EDEKA Bio Salami",
+   "details": [
+    "kräftig im Geschmack, SB-verpackt",
+    "100g"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/82502.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "172389",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Wiltmann Hähnchenbrustfilet in Aspik",
+   "details": [
+    "mit Chili verfeinert,  der magere Aufschnitt",
+    "100g"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/172389.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "167247",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Bauerngut Frische  Schweinekoteletts",
+   "details": [
+    "besonders mager, ideal für die Zubereitung in der Pfanne oder im Backofen",
+    "1000g"
+   ],
+   "preis": 5.55,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.55
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/167247.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175848",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Jäger- oder  Bauernfrühstück",
+   "details": [
+    "nach Art einer frischen Zwiebelmettwurst",
+    "150g  Packung"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": "1kg=8.60",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175848.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "159631",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Neuburger Fleischkäse",
+   "details": [
+    "gebacken aus Rind- und Schweinefleisch, im Stück als Braten oder Aufschnitt",
+    "100g"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/159631.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "152260",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Casa Modena Prosciutto di Parma italienischer Parmaschinken",
+   "details": [
+    "das Original 12 Monate gereift, nur echt, mit der Krone, hauchdünn geschnitten, ein echter Hochgenuss",
+    "100g"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/152260.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175906",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Wiltmann Leberpastete",
+   "details": [
+    "verschiedene Sorten, SB-verpackt",
+    "100g  Packung",
+    "Ø Regalpreis=1.99"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": "1kg=19.90",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175906.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173192",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Schinkenröllchen",
+   "details": [
+    "mit Merrettichcreme gefüllt, SB-verpackt",
+    "140g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=14.21",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173192.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "171615",
+   "kategorie": "fleisch-und-wurst",
+   "name": "Zarte Wiener-Würstchen",
+   "details": [
+    "von der Fleischerei  Meyer aus Hille, im Saitling",
+    "90g  Stück"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=11.00",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/171615.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "172005",
+   "kategorie": "fisch",
+   "name": "Beeck Feine Dillhappen",
+   "details": [
+    "Heringsfilet, in einer  delikaten Creme  mit ausgeprägter  Dillnote",
+    "100g"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/172005.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "171603",
+   "kategorie": "fisch",
+   "name": "Buttermakrelenfilets",
+   "details": [
+    "goldgelb geräuchert",
+    "100g"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/171603.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "171708",
+   "kategorie": "fisch",
+   "name": "Makrele  geräuchert",
+   "details": [
+    "goldgelb  aus dem Rauch",
+    "100g"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/171708.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "167692",
+   "kategorie": "fisch",
+   "name": "Rotbarschfilet",
+   "details": [
+    "aus Island, saftig und zart, ideal zum Braten und Dünsten",
+    "100g"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/167692.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175515",
+   "kategorie": "fisch",
+   "name": "Garnelen Kapern Deluxe",
+   "details": [
+    "in einer feinen Kaperncreme",
+    "100g"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175515.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175910",
+   "kategorie": "fisch",
+   "name": "Backfisch Zitrone-Kräuter",
+   "details": [
+    "Seelachsfilet, paniert und fein abgeschmeckt mit Kräutern und Zitrone, fertig für die Pfanne",
+    "100g"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175910.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "139181",
+   "kategorie": "kaese",
+   "name": "Kaltbach Le Gruyère AOP",
+   "details": [
+    "schweizer Hartkäse, fruchtig-pikanter Geschmack, mind. 49% Fett i.Tr.",
+    "100g"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/139181.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "169064",
+   "kategorie": "kaese",
+   "name": "Appenzeller",
+   "details": [
+    "schweizer Hartkäse aus Rohmilch, verschiedene Sorten, mind. 48% Fett i.Tr.",
+    "100g"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/169064.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "4753",
+   "kategorie": "kaese",
+   "name": "Huizer Gouda jung",
+   "details": [
+    "holländischer  Schnittkäse,  mind. 48% Fett i.Tr.",
+    "100g"
+   ],
+   "preis": 0.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.79
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/4753.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158501",
+   "kategorie": "kaese",
+   "name": "Castello Höhlenkäse",
+   "details": [
+    "dänischer Schnittkäse, vollmundig-aromatisch, mind. 50% Fett i.Tr.",
+    "100g"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158501.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "20484",
+   "kategorie": "kaese",
+   "name": "Emmi Der scharfe oder freche Maxx",
+   "details": [
+    "schweizer Schnittkäse, würziger Geschmack, mind. 58% Fett i.Tr.",
+    "100g"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/20484.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175508",
+   "kategorie": "kaese",
+   "name": "Brie de Meaux Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "französischer Weichkäse, pikanter Geschmack, mind. 45% Fett i.Tr.",
+    "100g"
+   ],
+   "preis": 2.22,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.22
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175508.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "174669",
+   "kategorie": "novecento",
+   "name": "Mini Berliner",
+   "details": [
+    "locker-leichter Hefeteig mit Mehrfrucht-Füllung",
+    "3  Stück"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/174669.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175950",
+   "kategorie": "novecento",
+   "name": "Schäfer's Bratapfel-Sahneschnitte",
+   "details": [
+    "Rührteigboden mit Äpfeln, Sultaninen, Haselnüssen und köstlicher Bratapfelsahne",
+    "Stück"
+   ],
+   "preis": 2.6,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.6
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175950.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "176087",
+   "kategorie": "novecento",
+   "name": "Bagel Bengel",
+   "details": [
+    "Weizenkleingebäck  verschieden belegt",
+    "Stück"
+   ],
+   "preis": 3.6,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.6
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/176087.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168824",
+   "kategorie": "novecento",
+   "name": "Schäfer’s Franzbrötchen",
+   "details": [
+    "süßes Plundergebäck aus Hefeteig, mit Zimt und Zucker",
+    "Stück"
+   ],
+   "preis": 1.3,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.3
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168824.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175425",
+   "kategorie": "novecento",
+   "name": "Schäfer's Chia Brot",
+   "details": [
+    "Mehrkornbrot mit Chiasamen, Sonnenblumenkernen und Leinsamen",
+    "500g  Laib"
+   ],
+   "preis": 3.25,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.25
+    }
+   ],
+   "grundpreis": "1kg=6.50",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175425.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "174881",
+   "kategorie": "novecento",
+   "name": "Schäfer's Kartoffelbrötchen",
+   "details": [
+    "Weizenkleingebäck mit Kartoffelflocken",
+    "Stück"
+   ],
+   "preis": 0.65,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.65
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/174881.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175911",
+   "kategorie": "backwaren",
+   "name": "Körnerglück",
+   "details": [
+    "Weizenbrötchen mit Sonnenblumenkernen und Mohn",
+    "Stück"
+   ],
+   "preis": 0.39,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.39
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175911.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "171812",
+   "kategorie": "backwaren",
+   "name": "Schoko Brioche",
+   "details": [
+    "mit köstlichen  Schokostücken  in wattig-weicher  Krume",
+    "Stück"
+   ],
+   "preis": 0.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.69
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/171812.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157699",
+   "kategorie": "backwaren",
+   "name": "Weizenmischbrot Anno",
+   "details": [
+    "traditionelles, rustikales Weizenmischbrot",
+    "800g  Laib"
+   ],
+   "preis": 2.22,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.22
+    }
+   ],
+   "grundpreis": "1kg=2.78",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157699.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166619",
+   "kategorie": "backwaren",
+   "name": "Spritzring",
+   "details": [
+    "Siedegebäck mit Fondantbezug",
+    "Stück"
+   ],
+   "preis": 0.55,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.55
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166619.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168013",
+   "kategorie": "backwaren",
+   "name": "Pizza-Burger",
+   "details": [
+    "Hefegebäck mit Rindfleisch, Zwiebeln und Käse überbacken",
+    "Stück"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168013.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175850",
+   "kategorie": "backwaren",
+   "name": "Käseschleife Salz & Pfeffer",
+   "details": [
+    "Weizenbrötchen mit Käse überbacken und Salz und Pfeffer verfeinert",
+    "Stück"
+   ],
+   "preis": 0.59,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.59
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175850.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168596",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA  Herzstücke Snacksalat",
+   "details": [
+    "verschiedene Sorten",
+    "280g  Packung"
+   ],
+   "preis": 2.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.79
+    }
+   ],
+   "grundpreis": "1kg=9.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168596.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "4294",
+   "kategorie": "obst-und-gemuese",
+   "name": "Deutsche Tafeläpfel Sorte Elstar, Gala, Boskoop,  Wellant oder Braeburn",
+   "details": [
+    "Kl.I, aus Hiddenhausen vom Obsthof Otte oder aus Lüdersfeld vom Obstbauer Wedeking",
+    "1000g"
+   ],
+   "preis": 2.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.79
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/4294.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158173",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA Herzstücke Israelische Avocados oder brasilianische  Mangos",
+   "details": [
+    "Kl.I, Sorte siehe Etikett",
+    "Stück"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158173.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173056",
+   "kategorie": "obst-und-gemuese",
+   "name": "Gut & Günstig Costa Rica WWF Bananen",
+   "details": [
+    "goldgelb gereift",
+    "1000g"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173056.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175837",
+   "kategorie": "obst-und-gemuese",
+   "name": "Deutscher Champignon-Mix",
+   "details": [
+    "Kl.I, braun und weiß",
+    "300g  Schale"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=8.30",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175837.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "176009",
+   "kategorie": "obst-und-gemuese",
+   "name": "Gut & Günstig Spanische Clementinen",
+   "details": [
+    "Kl.I",
+    "2,3kg  Kiste"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": "1kg=1.73",
+   "app_grundpreis": "Mit App: 1kg=1.30",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/176009.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "134891",
+   "kategorie": "obst-und-gemuese",
+   "name": "Gut & Günstig Spanischer Eisbergsalat Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "Kl.I, knackig frisch",
+    "Stück"
+   ],
+   "preis": 0.88,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.88
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/134891.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "117750",
+   "kategorie": "obst-und-gemuese",
+   "name": "Marokkanische Himbeeren, griechische Erdbeeren,  peruanische  Kulturheidelbeeren oder  mexikanische  Brombeeren",
+   "details": [
+    "Kl.I",
+    "170-300g  Packung"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=ab 9.97",
+   "app_grundpreis": "Mit App: 1kg=ab 6.63",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/117750.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173963",
+   "kategorie": "obst-und-gemuese",
+   "name": "Gut & Günstig Spanische Salatgurke",
+   "details": [
+    "Kl.I",
+    "Stück"
+   ],
+   "preis": 0.88,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.88
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173963.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "86308",
+   "kategorie": "obst-und-gemuese",
+   "name": "WEZ Deutsche Speisekartoffeln Cilena",
+   "details": [
+    "festkochend",
+    "5kg  Sack"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": "1kg=0.80",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/86308.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175857",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA Herzstücke Französische Speisekartoffeln Raclette Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "festkochend, Sorte siehe Etikett",
+    "1,5kg  Netz"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=1.33",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175857.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "134468",
+   "kategorie": "obst-und-gemuese",
+   "name": "Gut & Günstig Peruanische Tafeltrauben",
+   "details": [
+    "Kl.I, hell oder rot, kernlos, Sorte siehe Etikett",
+    "500g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=3.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/134468.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157815",
+   "kategorie": "obst-und-gemuese",
+   "name": "Jingold Griechische oder italienische  Kiwis",
+   "details": [
+    "Kl.I, Grün, Gold oder Exotic Red",
+    "Stück"
+   ],
+   "preis": 0.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157815.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175846",
+   "kategorie": "obst-und-gemuese",
+   "name": "Deutsche Kräuter",
+   "details": [
+    "verschiedene Sorten 13cm Topf"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175846.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173574",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA Herzstücke Deutscher  XXL Basilikum",
+   "details": [
+    "15cm Topf"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173574.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158555",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA Herzstücke Spanische Orangen",
+   "details": [
+    "Kl.I, mit Apeel behandelt",
+    "2kg  Netz"
+   ],
+   "preis": 3.33,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.33
+    }
+   ],
+   "grundpreis": "1kg=1.67",
+   "app_grundpreis": "Mit App: 1kg=1.50",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158555.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "39571",
+   "kategorie": "obst-und-gemuese",
+   "name": "Deutscher Grünkohl",
+   "details": [
+    "vielseitig verwendbar",
+    "1kg  Beutel"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/39571.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173196",
+   "kategorie": "obst-und-gemuese",
+   "name": "Deutsche Bio Rote Beete",
+   "details": [
+    "aus Steyerberg, vom Auehof Reese, aus Bioland Anbau",
+    "1000g"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173196.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166202",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA Bio Spanische  Rispentomaten",
+   "details": [
+    "Kl.II",
+    "500g  Schale"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=2.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166202.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "117324",
+   "kategorie": "obst-und-gemuese",
+   "name": "Deutscher Weiß-  oder Rotkohl",
+   "details": [
+    "Kl.I, vitaminreich",
+    "1000g"
+   ],
+   "preis": 0.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.69
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/117324.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "148868",
+   "kategorie": "obst-und-gemuese",
+   "name": "EDEKA Bio Spanische Zitronen",
+   "details": [
+    "Kl.II, Sorte siehe Etikett",
+    "500g  Netz"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=1.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/148868.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175466",
+   "kategorie": "obst-und-gemuese",
+   "name": "Koro Gefriergetrocknete Erdbeeren",
+   "details": [
+    "in Scheiben",
+    "100g  Beutel"
+   ],
+   "preis": 7.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 7.99
+    }
+   ],
+   "grundpreis": "1kg=79.90",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175466.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "163562",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "EDEKA Genussmomente Tête de Moine Rosetten",
+   "details": [
+    "gehobelt, mit Rohmilch hergestellt, mind. 51 % Fett i.Tr.",
+    "100g  Packung"
+   ],
+   "preis": 3.59,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.59
+    }
+   ],
+   "grundpreis": "1kg=35.90",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/163562.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "162971",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Pahmeyer Gemüsetaler oder Reibekuchen",
+   "details": [
+    "aus Werther",
+    "240/300g  Packung",
+    "Ø Regalpreis=1.89"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": "1kg=ab 6.30",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/162971.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "164991",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Steinhaus Pasta Rustica Tortellini",
+   "details": [
+    "verschiedene Sorten",
+    "200g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=9.95",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/164991.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175965",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Grana Padano fein",
+   "details": [
+    "italienischer Hartkäse mit Käsemühle, mind. 32% Fett i.Tr.",
+    "150g  Stück + Reibe"
+   ],
+   "preis": 4.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.79
+    }
+   ],
+   "grundpreis": "1kg=31.93",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175965.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "171571",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Like pflanzliche Fleischalternativen",
+   "details": [
+    "verschiedene Sorten",
+    "175/180g  Packung"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=ab 13.83",
+   "app_grundpreis": "Mit App: 1kg=ab 13.00",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/171571.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158224",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Wiesenhof Geflügel Bacon oder Hähnchen-Aufschnitt",
+   "details": [
+    "verschiedene Sorten",
+    "80g  Packung"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=18.63",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158224.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "150920",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Tulip Original Bacon",
+   "details": [
+    "in Scheiben",
+    "125g  Packung"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=11.92",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/150920.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "162964",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Homann Nudel- oder Kartoffelsalat",
+   "details": [
+    "verschiedene Sorten",
+    "375/400g  Becher"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=ab 4.48",
+   "app_grundpreis": "Mit App: 1kg=ab 3.98",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/162964.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "165096",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Bergader Bavaria Blu  oder Almzeit",
+   "details": [
+    "verschiedene Sorten",
+    "175g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=11.37",
+   "app_grundpreis": "Mit App: 1kg=10.23",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/165096.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170818",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Bärenmarke Die frische oder haltbare Milch",
+   "details": [
+    "1,5-3,8% Fett",
+    "1Ltr.  Packung"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170818.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175975",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Nadler Heringsfilets",
+   "details": [
+    "verschiedene Sorten",
+    "380g  Becher"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=6.55",
+   "app_grundpreis": "Mit App: 1kg=6.03",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175975.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "23277",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Gosch Heringssalate",
+   "details": [
+    "verschiedene Sorten",
+    "150g  Becher"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=13.27",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/23277.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175510",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Weihenstephan Frische Schlagsahne Nur gültig am Samstag 19.12.2026",
+   "details": [
+    "32% Fett",
+    "250g  Flasche"
+   ],
+   "preis": 0.88,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.88
+    }
+   ],
+   "grundpreis": "1kg=3.52",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175510.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "172879",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Philadelphia Frischkäsezubereitung",
+   "details": [
+    "verschiedene Sorten",
+    "100-200g  Becher"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=ab 4.95",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/172879.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "151223",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Ehrmann Almighurt",
+   "details": [
+    "verschiedene Sorten",
+    "100/150g Beutel/Becher"
+   ],
+   "preis": 0.35,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.35
+    }
+   ],
+   "grundpreis": "1kg=ab 2.33",
+   "app_grundpreis": "Mit App: 1kg=ab 1.93",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/151223.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "125138",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Mövenpick Feiner Joghurt oder Mousse",
+   "details": [
+    "verschiedene Sorten",
+    "80/150g  Becher"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=ab 6.60",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/125138.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166997",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Dr. Oetker Milchreis,  Pudding  oder Grütze",
+   "details": [
+    "verschiedene Sorten",
+    "400/500g  Becher"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=ab 3.58",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166997.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "151962",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Lätta",
+   "details": [
+    "verschiedene Sorten",
+    "450g  Becher"
+   ],
+   "preis": 1.19,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.19
+    }
+   ],
+   "grundpreis": "1kg=2.64",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/151962.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "119236",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "EDEKA Genussmomente Desserts",
+   "details": [
+    "verschiedene Sorten",
+    "2x100g  Packung"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=8.95",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/119236.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "160075",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Söbbeke Bio Kefir oder Joghurt",
+   "details": [
+    "verschiedene Sorten",
+    "500g  Glas",
+    "zzgl. 0.15 Pfand"
+   ],
+   "preis": 1.89,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.89
+    }
+   ],
+   "grundpreis": "1kg=3.78",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/160075.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "19800",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Henglein Kloßteig nach Thüringer Art Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "750g  Packung"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": "1kg=1.72",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/19800.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "160311",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Kerrygold Butterspezialitäten",
+   "details": [
+    "verschiedene Sorten",
+    "125g  Becher"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=15.92",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/160311.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "116804",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "EDEKA Genussmomente Trüffelbutter",
+   "details": [
+    "mit Sommertrüffeln  aus Italien",
+    "100g  Glas"
+   ],
+   "preis": 3.33,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.33
+    }
+   ],
+   "grundpreis": "1kg=33.30",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/116804.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158313",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "EDEKA Genussmomente Lachs Carpaccio",
+   "details": [
+    "handgesalzen, in hauchdünne Scheiben geschnitten",
+    "124g  Packung"
+   ],
+   "preis": 3.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.79
+    }
+   ],
+   "grundpreis": "1kg=30.56",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158313.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "151934",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Friedrichs Kodiak Wildlachs",
+   "details": [
+    "geräuchert",
+    "100g  Packung"
+   ],
+   "preis": 6.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.49
+    }
+   ],
+   "grundpreis": "1kg=64.90",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/151934.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "159978",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Landliebe Sahne- oder Grießpudding",
+   "details": [
+    "verschiedene Sorten",
+    "150/225g  Becher"
+   ],
+   "preis": 0.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.49
+    }
+   ],
+   "grundpreis": "1kg=ab 2.18",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/159978.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "142762",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Rügenwalder Mühle Veganer Aufschnitt",
+   "details": [
+    "verschiedene Sorten",
+    "70/80g  Packung"
+   ],
+   "preis": 1.11,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.11
+    }
+   ],
+   "grundpreis": "1kg=ab 13.88",
+   "app_grundpreis": "Mit App: 1kg=ab 12.38",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/142762.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "141971",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Wiltmann Salami",
+   "details": [
+    "aus Peckeloh, verschiedene Sorten",
+    "50/80g  Packung"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": "1kg=ab 16.13",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/141971.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "133130",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Gosch Garnelen in Aioli oder Dill",
+   "details": [
+    "125g  Becher"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=23.92",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/133130.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "145189",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Milram Käse",
+   "details": [
+    "verschiedene Sorten",
+    "150g  Packung/Beutel"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=9.93",
+   "app_grundpreis": "Mit App: 1kg=8.60",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/145189.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "134926",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "true fruits Smoothies",
+   "details": [
+    "verschiedene Sorten",
+    "750ml  Flasche"
+   ],
+   "preis": 3.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.49
+    }
+   ],
+   "grundpreis": "1Ltr.=4.65",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/134926.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175954",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Butaris Butterschmalz",
+   "details": [
+    "250g  Packung"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=11.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175954.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "116788",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "EDEKA Genussmomente Parmaschinken",
+   "details": [
+    "luftgetrockneter Rohschinken",
+    "70g  Packung"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": "1kg=57.00",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/116788.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175310",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Abraham Serrano Reserva oder Prosciutto Crudo hauchfein",
+   "details": [
+    "verschiedene Sorten",
+    "70g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=28.43",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175310.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "19103",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Spengemann Rauchenden oder Kohlwurst",
+   "details": [
+    "aus Kirchlengern, verschiedene Sorten",
+    "250/270g  Packung"
+   ],
+   "preis": 3.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.49
+    }
+   ],
+   "grundpreis": "1kg=ab 12.93",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/19103.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "94024",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "leif Pancake Teig oder Rührei",
+   "details": [
+    "504/495ml  Packung"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1Ltr.=ab 5.93",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/94024.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "142139",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Wiltmann Leber-Pastete",
+   "details": [
+    "verschiedene Sorten",
+    "100g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=19.90",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/142139.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "146884",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Arla Kaergarden Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "verschiedene Sorten",
+    "200g  Becher"
+   ],
+   "preis": 1.39,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.39
+    }
+   ],
+   "grundpreis": "1kg=6.95",
+   "app_grundpreis": "Mit App: 1kg=4.95",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/146884.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "104607",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Meggle Feine Butter oder Streichzart",
+   "details": [
+    "verschiedene Sorten",
+    "250g  Becher/Packung"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=3.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/104607.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157577",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Apostels Zaziki",
+   "details": [
+    "200g  Becher"
+   ],
+   "preis": 0.89,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.89
+    }
+   ],
+   "grundpreis": "1kg=4.45",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157577.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "174490",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Le Vignoble petit",
+   "details": [
+    "französischer Weichkäse, mind. 72% Fett i. Tr., SB-verpackt",
+    "200g  Becher"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1kg=29.95",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/174490.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175461",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Bauerngut Wiener Würstchen",
+   "details": [
+    "1000g  Packung"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175461.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157877",
+   "kategorie": "sb-frische-und-milchprodukte",
+   "name": "Wiesenhof Geflügel Wiener",
+   "details": [
+    "2x100g  Packung"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=12.45",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157877.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "156581",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Mövenpick Eiscreme",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "800/850ml  Packung"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": "1Ltr.=ab 1.99",
+   "app_grundpreis": "Mit App: 1Ltr.=ab 1.75",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/156581.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166118",
+   "kategorie": "tiefkuehlwaren",
+   "name": "EDEKA Genussmomente Eiscreme",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "310-510ml  Packung"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1Ltr.=ab 3.51",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166118.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166759",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Coppenrath & Wiese Unsere Goldstücke XXL",
+   "details": [
+    "verschieden Sorten",
+    "gefrostet",
+    "700g/1kg  Beutel"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=ab 2.99",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166759.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "165685",
+   "kategorie": "tiefkuehlwaren",
+   "name": "EDEKA  Herzstücke Junge Ente",
+   "details": [
+    "Handelsklasse A,  bratfertig, mit Hals und Innereien",
+    "gefrostet",
+    "z.B.:2,4kg Stück=11.98 1000g"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/165685.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "141890",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Frosta Schlemmerfilet  oder Fischstäbchen",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "360-450g  Packung"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": "1kg=ab 8.87",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/141890.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166934",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Costa Pacific Prawns",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "200-275g  Beutel"
+   ],
+   "preis": 7.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 7.99
+    }
+   ],
+   "grundpreis": "1kg=ab 29.05",
+   "app_grundpreis": "Mit App: 1kg=ab 25.42",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166934.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "152201",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Frosta Gemüsepfannen",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "480/600g Beutel"
+   ],
+   "preis": 1.88,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.88
+    }
+   ],
+   "grundpreis": "1kg=ab 3.13",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/152201.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "116758",
+   "kategorie": "tiefkuehlwaren",
+   "name": "EDEKA Genussmomente Festtags-Kroketten",
+   "details": [
+    "mit feinem Buttergeschmack, verfeinert  mit Milch und Sahne",
+    "gefrostet",
+    "450g  Beutel"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": "1kg=3.76",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/116758.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "153639",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Followfood Bio Lachsfilets",
+   "details": [
+    "ohne Haut",
+    "gefrostet",
+    "160g  Packung"
+   ],
+   "preis": 7.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 7.49
+    }
+   ],
+   "grundpreis": "1kg=46.81",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/153639.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175190",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Costa Lachsfilets Nur gültig am Samstag 19.12.2026",
+   "details": [
+    "gefrostet",
+    "3x140g  Packung"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": "1kg=23.79",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175190.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168248",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Dr. Oetker Pizza Ristorante, Piccola oder Bistro Flammkuchen",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "265-410g  Packung"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=ab 4.37",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168248.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158995",
+   "kategorie": "tiefkuehlwaren",
+   "name": "McCain Golden Longs, Steakhouse Frites oder Max Crunch Skinny Fries",
+   "details": [
+    "gefrostet",
+    "500-650g  Beutel"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=ab 2.75",
+   "app_grundpreis": "Mit App: 1kg=ab 2.45",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158995.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "156760",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Agrarfrost Minions oder Frites",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "450/750g  Beutel"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=ab 2.39",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/156760.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "162129",
+   "kategorie": "tiefkuehlwaren",
+   "name": "Coppenrath & Wiese Festtagstorten",
+   "details": [
+    "verschiedene Sorten",
+    "gefrostet",
+    "780-1550g  Packung"
+   ],
+   "preis": 8.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 8.99
+    }
+   ],
+   "grundpreis": "1kg=ab 5.80",
+   "app_grundpreis": "Mit App: 1kg=ab 5.15",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/162129.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175323",
+   "kategorie": "grundnahrungsmittel",
+   "name": "EDEKA Herzstücke Lafer Selection Fond",
+   "details": [
+    "verschiedene Sorten",
+    "400ml  Glas"
+   ],
+   "preis": 2.22,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.22
+    }
+   ],
+   "grundpreis": "1Ltr.=5.55",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175323.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "111571",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Meica Deutschländer oder Dicke Deutschländer",
+   "details": [
+    "verschiedene Sorten",
+    "660/670g Glas 330/360g Abtropfgewicht"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=ab 8.31",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/111571.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "146187",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Schwartau Dessertsaucen",
+   "details": [
+    "verschiedene Sorten",
+    "125ml  Flasche"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": "1Ltr.=13.52",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/146187.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "159409",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Bertolli Olivenöl",
+   "details": [
+    "verschiedene Sorten",
+    "500ml  Flasche"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1Ltr.=11.98",
+   "app_grundpreis": "Mit App: 1Ltr.=9.98",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/159409.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "165568",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Samyang Instantnudeln",
+   "details": [
+    "verschiedene Sorten",
+    "130/140g  Packung"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=ab 12.79",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/165568.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "117225",
+   "kategorie": "grundnahrungsmittel",
+   "name": "HOLLAND'S Hühnersuppe Classic",
+   "details": [
+    "aus Minden",
+    "700g  Glas"
+   ],
+   "preis": 6.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.99
+    }
+   ],
+   "grundpreis": "1kg=9.99",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/117225.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "136111",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Maggi Ravioli",
+   "details": [
+    "verschiedene Sorten",
+    "800g  Dose"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=2.49",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/136111.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "150001",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Knorr Soßen",
+   "details": [
+    "verschiedene Sorten",
+    "2/3er  Packung"
+   ],
+   "preis": 0.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.79
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/150001.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "121554",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Mövenpick Gourmet-Frühstück Fruchtaufstrich",
+   "details": [
+    "verschiedene Sorten",
+    "250g  Glas"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1kg=9.16",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/121554.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175173",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Schwartau the jam Konfitüre",
+   "details": [
+    "verschiedene Sorten",
+    "220g  Glas"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1kg=10.41",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175173.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175499",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Tante Franzi Herzhafte Aufstriche",
+   "details": [
+    "verschiedene Sorten",
+    "180g  Glas"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=16.61",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175499.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175497",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Mestemacher Gourmet Pumpernickel oder Vollkornrolle",
+   "details": [
+    "250g  Packung"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=5.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175497.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "79853",
+   "kategorie": "grundnahrungsmittel",
+   "name": "3 Glocken Genuss Pur Teigwaren",
+   "details": [
+    "verschiedene Ausformungen",
+    "500g  Beutel"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=2.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/79853.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "135393",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Barilla Teigwaren",
+   "details": [
+    "verschiedene Ausformungen",
+    "500g  Packung"
+   ],
+   "preis": 0.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.79
+    }
+   ],
+   "grundpreis": "1kg=1.58",
+   "app_grundpreis": "Mit App: 1kg=1.38",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/135393.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "156602",
+   "kategorie": "grundnahrungsmittel",
+   "name": "EDEKA Herzstücke Lasagne oder Tagliatelle",
+   "details": [
+    "verschiedene Sorten",
+    "500g  Packung"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1kg=2.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/156602.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "164863",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Nescafé Gold Typ Espresso oder Classic",
+   "details": [
+    "verschiedene Sorten",
+    "100/200g  Glas"
+   ],
+   "preis": 6.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.49
+    }
+   ],
+   "grundpreis": "1kg=ab 32.45",
+   "app_grundpreis": "Mit App: 1kg=ab 29.95",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/164863.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175075",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Nestlé Nesquik",
+   "details": [
+    "verschiedene Sorten",
+    "280/350g Beutel/Dose"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=ab 5.69",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175075.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "93491",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Jacobs oder Senseo Kaffeepads",
+   "details": [
+    "verschiedene Sorten",
+    "8-18er  Packung"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/93491.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "162966",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Lavazza Kapseln oder Pads",
+   "details": [
+    "verschiedene Sorten",
+    "10/18er Packung/Beutel"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/162966.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175969",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Dr. Oetker Premium Backmischungen Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "verschiedene Sorten",
+    "330-670g  Packung"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=ab 3.72",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175969.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "125578",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Kühne Maiskölbchen",
+   "details": [
+    "180g  Glas"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=13.83",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/125578.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "152331",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Dr. Oetker Vitalis Müsli",
+   "details": [
+    "verschiedene Sorten",
+    "390-600g  Packung"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1kg=ab 3.82",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/152331.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168572",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Barilla Pastasaucen Spezialitäten",
+   "details": [
+    "verschiedene Sorten",
+    "300/400g  Glas"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=ab 7.48",
+   "app_grundpreis": "Mit App: 1kg=ab 6.73",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168572.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "130997",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Barilla Saucen Klassiker oder Pesto",
+   "details": [
+    "verschiedene Sorten",
+    "190-400g  Glas"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=ab 4.98",
+   "app_grundpreis": "Mit App: 1kg=ab 4.23",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/130997.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "164573",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Dallmayr Home Barista",
+   "details": [
+    "ganze Bohne, verschiedene Sorten",
+    "1kg  Beutel"
+   ],
+   "preis": 15.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 15.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/164573.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "152300",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Lavazza Espresso oder Caffè Crema",
+   "details": [
+    "ganze Bohne, verschiedene Sorten",
+    "1kg  Packung"
+   ],
+   "preis": 11.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 11.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/152300.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "117729",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Melitta Filterkaffee",
+   "details": [
+    "verschiedene Sorten",
+    "500g  Vakuum-Packung"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1kg=11.98",
+   "app_grundpreis": "Mit App: 1kg=8.98",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/117729.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "122607",
+   "kategorie": "grundnahrungsmittel",
+   "name": "J.J. Darboven Café Intenciòn Aromatico",
+   "details": [
+    "Bio-Röstkaffee, gemahlen, 100% Arabica",
+    "500g  Packung"
+   ],
+   "preis": 9.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.49
+    }
+   ],
+   "grundpreis": "1kg=18.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/122607.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175464",
+   "kategorie": "grundnahrungsmittel",
+   "name": "EDEKA Herzstücke Gourmet Apfelrotkohl oder Sauerkraut",
+   "details": [
+    "400g  Beutel"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=2.48",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175464.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "159228",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Hengstenberg Mildessa Mildes Sauerkraut",
+   "details": [
+    "verschiedene Sorten, in 2 Minuten zum Genuss",
+    "400g  Beutel"
+   ],
+   "preis": 1.88,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.88
+    }
+   ],
+   "grundpreis": "1kg=4.70",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/159228.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "26781",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Maille Dijon Senf",
+   "details": [
+    "200ml  Glas"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1Ltr.=11.45",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/26781.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "133839",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Dr. Oetker Süße Mahlzeit",
+   "details": [
+    "verschiedene Sorten",
+    "je  Beutel"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/133839.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "167366",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Cupper Bio Tee",
+   "details": [
+    "verschiedene Sorten",
+    "20er  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/167366.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "172173",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Harry Sammy's Toast",
+   "details": [
+    "verschiedene Sorten",
+    "500g  Packung"
+   ],
+   "preis": 1.19,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.19
+    }
+   ],
+   "grundpreis": "1kg=2.38",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/172173.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168585",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Gut & Günstig Dinkeltoastbrötchen",
+   "details": [
+    "335g  Packung"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=2.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168585.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "172737",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Papa Joe’s Tomaten Ketchup oder Mayonnaise",
+   "details": [
+    "500ml  Flasche"
+   ],
+   "preis": 1.59,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.59
+    }
+   ],
+   "grundpreis": "1Ltr.=3.18",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/172737.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "172470",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Heinz Tomato Ketchup oder Mayonnaise",
+   "details": [
+    "verschiedene Sorten",
+    "400ml  Flasche",
+    "Ø Regalpreis = 2.79"
+   ],
+   "preis": 2.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.79
+    }
+   ],
+   "grundpreis": "1Ltr.=6.98",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/172470.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "142994",
+   "kategorie": "grundnahrungsmittel",
+   "name": "Harry Bauern Goldkrüstchen oder Bäcker Premium Krüstchen",
+   "details": [
+    "6er/480g  Beutel"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=3.73",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/142994.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "130602",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Leibniz Minis",
+   "details": [
+    "verschiedene Sorten",
+    "125/150g  Beutel"
+   ],
+   "preis": 2.22,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.22
+    }
+   ],
+   "grundpreis": "1kg=ab 14.80",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/130602.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "167048",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Ritz Original Cracker",
+   "details": [
+    "200g  Packung"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": "1kg=8.45",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/167048.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "142009",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Dr. Oetker Kleine Kuchen",
+   "details": [
+    "verschiedene Sorten",
+    "140g  Packung"
+   ],
+   "preis": 1.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.79
+    }
+   ],
+   "grundpreis": "1kg=12.79",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/142009.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168237",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Katjes Family Fruchtgummi oder Lakritz",
+   "details": [
+    "verschiedene Sorten",
+    "300g  Packung",
+    "Ø Regalpreis=1.49"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": "1kg=4.97",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168237.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173018",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Lorenz Crunchips oder Nic Nac’s",
+   "details": [
+    "verschiedene Sorten",
+    "110-150g  Beutel"
+   ],
+   "preis": 0.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.99
+    }
+   ],
+   "grundpreis": "1kg=ab 6.60",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173018.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170095",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Gut & Günstig Muffins",
+   "details": [
+    "4 Stück 360g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=5.53",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170095.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170815",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Haribo Fruchtgummi oder Lakritz",
+   "details": [
+    "verschiedene Sorten",
+    "125-175g  Beutel"
+   ],
+   "preis": 0.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.79
+    }
+   ],
+   "grundpreis": "1kg=ab 4.51",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170815.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "119654",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Ferrero Mon Cheri",
+   "details": [
+    "157g  Packung"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1kg=15.86",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/119654.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "97433",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Lindt Lindor",
+   "details": [
+    "100g  Packung"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": "1kg=39.90",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/97433.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "151070",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Nestlé Choco Crossies oder Choclait Chips",
+   "details": [
+    "verschiedene Sorten",
+    "115/150g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=ab 13.27",
+   "app_grundpreis": "Mit App: 1kg=ab 11.93",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/151070.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166191",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Storck Toffifee Nur gültig am Samstag 19.12.2026",
+   "details": [
+    "48er/400g  Packung"
+   ],
+   "preis": 3.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.49
+    }
+   ],
+   "grundpreis": "1kg=8.73",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166191.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "144411",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Leibniz Pick Up",
+   "details": [
+    "verschiedene Sorten",
+    "127/140g  Beutel"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=ab 14.21",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/144411.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "141083",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Ferrero Kinder Duo",
+   "details": [
+    "150g  Packung"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1kg=15.27",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/141083.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "145669",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Eszet Schnitten",
+   "details": [
+    "verschiedene Sorten",
+    "75g  Packung"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": "1kg=22.53",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/145669.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "167505",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "EDEKA  Herzstücke Schokolade",
+   "details": [
+    "verschiedene Sorten",
+    "90g  Tafel"
+   ],
+   "preis": 0.88,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.88
+    }
+   ],
+   "grundpreis": "1kg=9.78",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/167505.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175623",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Millionärs-Bar Vollmilch-Schokolade",
+   "details": [
+    "verschiedene Sorten, mit Payback-Gewinnspiel",
+    "360g  Tafel"
+   ],
+   "preis": 3.33,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.33
+    }
+   ],
+   "grundpreis": "1kg=9.25",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175623.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "134144",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Ritter Sport XXL Schokolade",
+   "details": [
+    "verschiedene Sorten",
+    "218/250g  Tafel"
+   ],
+   "preis": 3.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.49
+    }
+   ],
+   "grundpreis": "1kg=ab 13.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/134144.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166026",
+   "kategorie": "suesswaren-und-knabbereien",
+   "name": "Bahlsen Gebäck",
+   "details": [
+    "verschiedene Sorten",
+    "97-150g  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": "1kg=ab 13.27",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166026.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170056",
+   "kategorie": "getraenke",
+   "name": "Jim Beam Black Label",
+   "details": [
+    "45% Vol.",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 18.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 18.99
+    }
+   ],
+   "grundpreis": "1Ltr.=27.13",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170056.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "73603",
+   "kategorie": "getraenke",
+   "name": "Jack Daniels Gentleman Jack",
+   "details": [
+    "40% Vol.",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 19.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 19.99
+    }
+   ],
+   "grundpreis": "1Ltr.=28.56",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/73603.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157424",
+   "kategorie": "getraenke",
+   "name": "Jack Daniels",
+   "details": [
+    "verschiedene Sorten",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 15.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 15.99
+    }
+   ],
+   "grundpreis": "1Ltr.=22.84",
+   "app_grundpreis": "Mit App: 1Ltr.=21.41",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157424.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "161410",
+   "kategorie": "getraenke",
+   "name": "Lillet Aperitif",
+   "details": [
+    "verschiedene Sorten, 17% Vol.",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 10.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.49
+    }
+   ],
+   "grundpreis": "1Ltr.=13.99",
+   "app_grundpreis": "Mit App: 1Ltr.=13.32",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/161410.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "163985",
+   "kategorie": "getraenke",
+   "name": "Martini",
+   "details": [
+    "verschiedene Sorten",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 6.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.99
+    }
+   ],
+   "grundpreis": "1Ltr.=9.32",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/163985.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170843",
+   "kategorie": "getraenke",
+   "name": "Störtebeker Bierspezialitäten oder Schatzkiste",
+   "details": [
+    "verschiedene  Sorten",
+    "Träger 4x0,5/ 6x0,5Ltr.  Flasche",
+    "zzgl. 0.32/0.48 Pfand"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1Ltr.=ab 2.00",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170843.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "155330",
+   "kategorie": "getraenke",
+   "name": "Bumbu The Original Rum",
+   "details": [
+    "40% Vol.",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 27.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 27.99
+    }
+   ],
+   "grundpreis": "1Ltr.=39.99",
+   "app_grundpreis": "Mit App: 1Ltr.=35.70",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/155330.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "152557",
+   "kategorie": "getraenke",
+   "name": "Coca Cola, Fanta  oder Sprite",
+   "details": [
+    "verschiedene Sorten",
+    "Kiste 12x1Ltr.  PET-Flasche",
+    "zzgl. 3.30 Pfand"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": "1Ltr.=0.83",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/152557.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "163330",
+   "kategorie": "getraenke",
+   "name": "Pepsi Cola, Schwip Schwap oder 7Up",
+   "details": [
+    "verschiedene Sorten",
+    "1,25Ltr.  PET-Flasche",
+    "zzgl. 0.25 Pfand"
+   ],
+   "preis": 0.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.79
+    }
+   ],
+   "grundpreis": "1Ltr.=0.63",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/163330.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175939",
+   "kategorie": "getraenke",
+   "name": "EDEKA Bio Orangensaft",
+   "details": [
+    "100% Direktsaft",
+    "0,75Ltr.  Glasflasche"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1Ltr.=3.32",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175939.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175195",
+   "kategorie": "getraenke",
+   "name": "Verpoorten Eierlikör",
+   "details": [
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 10.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.99
+    }
+   ],
+   "grundpreis": "1Ltr.=15.70",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175195.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "158050",
+   "kategorie": "getraenke",
+   "name": "Red Bull Energy Drink",
+   "details": [
+    "Träger 4x0,25Ltr.  Dose",
+    "zzgl. 1.00 Pfand",
+    "Ø Regalpreis=5.49"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/158050.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "28130",
+   "kategorie": "getraenke",
+   "name": "Booster Energy-Drink",
+   "details": [
+    "verschiedene Sorten",
+    "0,33Ltr.  Dose",
+    "zzgl. 0.25 Pfand"
+   ],
+   "preis": 0.59,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.59
+    }
+   ],
+   "grundpreis": "1Ltr.=1.79",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/28130.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "151264",
+   "kategorie": "getraenke",
+   "name": "Amecke Sanfte oder Plus-Säfte",
+   "details": [
+    "verschiedene Sorten",
+    "1Ltr.  Packung",
+    "Ausgenommen sind Citrus Orange und  Mandarine Orange"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/151264.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "146596",
+   "kategorie": "getraenke",
+   "name": "Rauch Happy Day Säfte",
+   "details": [
+    "verschiedene Sorten",
+    "1Ltr.  Packung"
+   ],
+   "preis": 1.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/146596.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "103339",
+   "kategorie": "getraenke",
+   "name": "Jameson Irish Whiskey",
+   "details": [
+    "40% Vol.",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 14.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 14.99
+    }
+   ],
+   "grundpreis": "1Ltr.=21.41",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/103339.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "2166",
+   "kategorie": "getraenke",
+   "name": "Gerolsteiner Mineralwasser",
+   "details": [
+    "verschiedene Sorten",
+    "Kiste 12x1Ltr.  PET-Flasche",
+    "zzgl. 3.30 Pfand"
+   ],
+   "preis": 6.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.49
+    }
+   ],
+   "grundpreis": "1Ltr.=0.54",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/2166.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "93411",
+   "kategorie": "getraenke",
+   "name": "Carolinen Mineralwasser",
+   "details": [
+    "aus Bielefeld, verschiedene Sorten",
+    "Kiste 12x1Ltr.  PET-Flasche",
+    "zzgl. 4.50 Pfand"
+   ],
+   "preis": 4.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.99
+    }
+   ],
+   "grundpreis": "1Ltr.=0.42",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/93411.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "119658",
+   "kategorie": "getraenke",
+   "name": "Warsteiner Pils",
+   "details": [
+    "verschiedene Sorten",
+    "Kiste 24x0,33/ 20x0,5Ltr.  Flasche",
+    "zzgl. 3.10/3.42 Pfand"
+   ],
+   "preis": 10.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.99
+    }
+   ],
+   "grundpreis": "1Ltr.=ab 1.10",
+   "app_grundpreis": "Mit App: 1Ltr.=ab 1.00",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/119658.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "144931",
+   "kategorie": "getraenke",
+   "name": "Herforder Pils",
+   "details": [
+    "Kiste 20x0,33Ltr.  Flasche",
+    "zzgl. 3,10 Pfand"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": "1Ltr.=1.51",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/144931.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "2228",
+   "kategorie": "getraenke",
+   "name": "Jever Pils",
+   "details": [
+    "verschiedene Sorten",
+    "Kiste 24x0,33Ltr.  Flasche",
+    "zzgl. 3.42 Pfand"
+   ],
+   "preis": 10.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.99
+    }
+   ],
+   "grundpreis": "1Ltr.=1.39",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/2228.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "150468",
+   "kategorie": "getraenke",
+   "name": "Krombacher Pils Frische-Fässchen",
+   "details": [
+    "mit eingebautem Easy-Zapfhahn und CO2-System",
+    "5Ltr.  Fass"
+   ],
+   "preis": 10.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.99
+    }
+   ],
+   "grundpreis": "1Ltr.=2.20",
+   "app_grundpreis": "Mit App: 1Ltr.=2.10",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/150468.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "119976",
+   "kategorie": "getraenke",
+   "name": "Störtebeker Pilsener",
+   "details": [
+    "Träger 6x0,5Ltr.  Flasche",
+    "zzgl. 0.48 Pfand"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1Ltr.=2.00",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/119976.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "154243",
+   "kategorie": "getraenke",
+   "name": "Jever Pilsener",
+   "details": [
+    "Kiste 20x0,5Ltr.  Flasche",
+    "zzgl. 3.10 Pfand"
+   ],
+   "preis": 10.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.99
+    }
+   ],
+   "grundpreis": "1Ltr.=1.10",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/154243.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "95744",
+   "kategorie": "getraenke",
+   "name": "Pilsner Urquell",
+   "details": [
+    "Kiste 20x0,5Ltr.  Flasche",
+    "zzgl. 3.10 Pfand"
+   ],
+   "preis": 15.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 15.99
+    }
+   ],
+   "grundpreis": "1Ltr.=1.60",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/95744.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "153712",
+   "kategorie": "getraenke",
+   "name": "Radeberger Pilsener",
+   "details": [
+    "Kiste 20x0,5Ltr.  Flasche",
+    "zzgl. 3.10 Pfand"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": "1Ltr.=1.00",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/153712.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "39843",
+   "kategorie": "getraenke",
+   "name": "Rotwild Dornfelder",
+   "details": [
+    "Rheinhessen, trocken, halbtrocken oder lieblich",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 3.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.29
+    }
+   ],
+   "grundpreis": "1Ltr.=4.39",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/39843.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "169049",
+   "kategorie": "getraenke",
+   "name": "Winzer vom Weinsberger Tal Trollinger mit Lemberger",
+   "details": [
+    "Württemberg, halbtrocken",
+    "1Ltr.  Flasche"
+   ],
+   "preis": 5.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/169049.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "163929",
+   "kategorie": "getraenke",
+   "name": "Württemberger Weine",
+   "details": [
+    "Württemberg, verschiedene Sorten",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 3.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.49
+    }
+   ],
+   "grundpreis": "1Ltr.=4.65",
+   "app_grundpreis": "Mit App: 1Ltr.=3.99",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/163929.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173692",
+   "kategorie": "getraenke",
+   "name": "Doppio Passo Weine oder Prosecco",
+   "details": [
+    "Italien, verschiedene Sorten",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 4.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.99
+    }
+   ],
+   "grundpreis": "1Ltr.=6.65",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173692.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "169227",
+   "kategorie": "getraenke",
+   "name": "Kylie Minogue Prosecco",
+   "details": [
+    "Rose",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 6.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.99
+    }
+   ],
+   "grundpreis": "1Ltr.=9.32",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/169227.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "112426",
+   "kategorie": "getraenke",
+   "name": "Rotkäppchen Deutscher Sekt oder Fruchtsecco",
+   "details": [
+    "verschiedene Sorten",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1Ltr.=3.32",
+   "app_grundpreis": "Mit App: 1Ltr.=2.92",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/112426.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "164460",
+   "kategorie": "getraenke",
+   "name": "Mumm Deutscher Sekt Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "verschiedene Sorten",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 3.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.79
+    }
+   ],
+   "grundpreis": "1Ltr.=5.05",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/164460.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "130025",
+   "kategorie": "getraenke",
+   "name": "Fürst von Metternich Deutscher Sekt",
+   "details": [
+    "verschiedene Sorten",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1Ltr.=7.99",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/130025.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "161467",
+   "kategorie": "getraenke",
+   "name": "Moët & Chandon Champagner",
+   "details": [
+    "Frankreich, trocken",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 34.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 34.99
+    }
+   ],
+   "grundpreis": "1Ltr.=46.65",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/161467.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "163942",
+   "kategorie": "getraenke",
+   "name": "Brut Dargent Sekt",
+   "details": [
+    "verschiedene Sorten, Frankreich",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 6.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 6.99
+    }
+   ],
+   "grundpreis": "1Ltr.=9.32",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/163942.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "167816",
+   "kategorie": "getraenke",
+   "name": "Volvic Vitamin oder Bio Tee",
+   "details": [
+    "verschiedene Sorten",
+    "0,75Ltr.  PET-Flasche",
+    "zzgl. 0.25 Pfand"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1Ltr.=1.99",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/167816.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "152951",
+   "kategorie": "getraenke",
+   "name": "Chantré Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "verschiedene Sorten",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 5.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 5.99
+    }
+   ],
+   "grundpreis": "1Ltr.=8.56",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/152951.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "103963",
+   "kategorie": "getraenke",
+   "name": "Thomas Henry Bittere Limonaden",
+   "details": [
+    "verschiedene Sorten",
+    "0,75Ltr.  Glasflasche",
+    "zzgl. 0.15 Pfand"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1Ltr.=3.05",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/103963.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "13354",
+   "kategorie": "getraenke",
+   "name": "Bombay Gin",
+   "details": [
+    "verschiedene Sorten",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 15.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 15.99
+    }
+   ],
+   "grundpreis": "1Ltr.=22.84",
+   "app_grundpreis": "Mit App: 1Ltr.=22.13",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/13354.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "97922",
+   "kategorie": "getraenke",
+   "name": "Asbach Uralt",
+   "details": [
+    "Deutscher Weinbrand, 36% Vol.",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 9.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 9.99
+    }
+   ],
+   "grundpreis": "1Ltr.=14.27",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/97922.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "153605",
+   "kategorie": "getraenke",
+   "name": "Havana Club",
+   "details": [
+    "verschiedene Sorten",
+    "0,7Ltr.  Flasche"
+   ],
+   "preis": 10.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 10.99
+    }
+   ],
+   "grundpreis": "1Ltr.=15.70",
+   "app_grundpreis": "Mit App: 1Ltr.=14.27",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/153605.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "65722",
+   "kategorie": "getraenke",
+   "name": "Königschaffhausen-Kiechlinsbergen Ölberg Grauburgunder oder Steingrüble Pinot Noir",
+   "details": [
+    "Baden, trocken",
+    "0,75Ltr.  Flasche"
+   ],
+   "preis": 4.79,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.79
+    }
+   ],
+   "grundpreis": "1Ltr.=6.39",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/65722.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170498",
+   "kategorie": "drogerie",
+   "name": "Nivea Deo Spray",
+   "details": [
+    "verschiedene Varianten",
+    "150ml  Flasche"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": "1Ltr.=16.60",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170498.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "166816",
+   "kategorie": "drogerie",
+   "name": "8x4 Deospray",
+   "details": [
+    "verschiedene Varianten",
+    "150ml  Sprühdose"
+   ],
+   "preis": 2.95,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.95
+    }
+   ],
+   "grundpreis": "1Ltr.=19.67",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/166816.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "170129",
+   "kategorie": "drogerie",
+   "name": "Nivea Duschgel",
+   "details": [
+    "verschiedene Varianten",
+    "250ml  Flasche"
+   ],
+   "preis": 1.69,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.69
+    }
+   ],
+   "grundpreis": "1Ltr.=6.76",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/170129.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "165852",
+   "kategorie": "drogerie",
+   "name": "Tesori d’Oriente Duschgel",
+   "details": [
+    "verschiedene Varianten",
+    "250ml  Tube"
+   ],
+   "preis": 2.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.29
+    }
+   ],
+   "grundpreis": "1Ltr.=9.16",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/165852.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175507",
+   "kategorie": "drogerie",
+   "name": "Gut & Günstig Scheiben-Frostschutz",
+   "details": [
+    "schützt bis -30°C, biologisch abbaubar, streifenfrei",
+    "5Ltr.  Kanister"
+   ],
+   "preis": 4.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.99
+    }
+   ],
+   "grundpreis": "1Ltr.=1.00",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175507.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "127866",
+   "kategorie": "drogerie",
+   "name": "Tena Discreet oder Silhouette Hygieneeinlagen",
+   "details": [
+    "verschiedene Varianten und Inhalte",
+    "je  Packung"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/127866.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "175995",
+   "kategorie": "drogerie",
+   "name": "4Paws Premium Pastete Hundenahrung Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "verschiedene Varianten",
+    "300g  Schale"
+   ],
+   "preis": 1.59,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.59
+    }
+   ],
+   "grundpreis": "1kg=5.30",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/175995.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "159930",
+   "kategorie": "drogerie",
+   "name": "Sheba Katzennahrung",
+   "details": [
+    "verschiedene Varianten",
+    "85g  Beutel/Schale"
+   ],
+   "preis": 0.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 0.49
+    }
+   ],
+   "grundpreis": "1kg=5.76",
+   "app_grundpreis": "Mit App: 1kg=4.59",
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/159930.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "164408",
+   "kategorie": "drogerie",
+   "name": "Schauma Shampoo oder Spülung",
+   "details": [
+    "verschiedene Varianten",
+    "250/400ml Flasche"
+   ],
+   "preis": 1.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.49
+    }
+   ],
+   "grundpreis": "1Ltr.=ab 3.73",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/164408.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "154668",
+   "kategorie": "drogerie",
+   "name": "Vitakraft XXL Hundesnacks",
+   "details": [
+    "verschiedene Varianten",
+    "200/250g  Packung"
+   ],
+   "preis": 4.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.99
+    }
+   ],
+   "grundpreis": "1kg=ab 19.96",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/154668.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "120598",
+   "kategorie": "drogerie",
+   "name": "Kleenex Balsam Taschentücher",
+   "details": [
+    "verschiedene Varianten und Inhalte",
+    "je  Packung"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/120598.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "154671",
+   "kategorie": "drogerie",
+   "name": "Regina Toilettenpapier Kamille Gültig von Donnerstag 17.12. bis Samstag 19.12.2026",
+   "details": [
+    "3-lagig, 16x150 Blatt",
+    "je  Packung"
+   ],
+   "preis": 4.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/154671.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "168221",
+   "kategorie": "drogerie",
+   "name": "Renova Toilettenpapier hypoallergen",
+   "details": [
+    "3-lagig, 9x150 Blatt",
+    "je  Packung"
+   ],
+   "preis": 2.49,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.49
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/168221.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "159125",
+   "kategorie": "drogerie",
+   "name": "Cottonelle Feuchtes Toilettenpapier",
+   "details": [
+    "verschiedene Varianten",
+    "42er  Nachfüllpackung"
+   ],
+   "preis": 1.19,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.19
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/159125.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "161463",
+   "kategorie": "drogerie",
+   "name": "Purina One Katzennahrung",
+   "details": [
+    "verschiedene Varianten",
+    "750g  Beutel"
+   ],
+   "preis": 2.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 2.99
+    }
+   ],
+   "grundpreis": "1kg=3.99",
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/161463.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "161081",
+   "kategorie": "drogerie",
+   "name": "Ariel Waschmittel",
+   "details": [
+    "verschiedene Varianten",
+    "60-80 Waschanwendungen 1WA ab 0.21"
+   ],
+   "preis": 16.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 16.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/161081.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "171458",
+   "kategorie": "drogerie",
+   "name": "Dalli oder Dash Waschmittel",
+   "details": [
+    "verschiedene Varianten",
+    "18-27 Waschanwendungen 1WA=ab 0.15"
+   ],
+   "preis": 3.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 3.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/171458.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "173803",
+   "kategorie": "drogerie",
+   "name": "Softlan Weichspüler",
+   "details": [
+    "verschiedene Varianten",
+    "31/45 Waschanwendungen 1WA=ab 0.03"
+   ],
+   "preis": 1.29,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 1.29
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/173803.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": "157247",
+   "kategorie": "drogerie",
+   "name": "Perwoll Waschmittel",
+   "details": [
+    "verschiedene Varianten",
+    "27 Waschanwendungen 1WA=0.18"
+   ],
+   "preis": 4.99,
+   "preise_roh": [
+    {
+     "klasse": "angebot__item-price__offer",
+     "preis": 4.99
+    }
+   ],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/angebote/157247.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Jetzt Champignons kaufen und gratis Petersilie dazu bekommen!",
+    "*Nur solange der Vorrat reicht"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_plus_petersilie.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Mehr kaufen, mehr sparen!"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_doppio_passo.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Jetzt extra sparen!"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_Dorfkrug.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Jetzt extra sparen!"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_herstuecke_kaese.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Jetzt extra sparen!"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_lindor.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Jetzt extra sparen mit der EDEKA App!"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_milka_app.jpg"
+  },
+  {
+   "markt": "WEZ",
+   "id": null,
+   "kategorie": null,
+   "name": "",
+   "details": [
+    "Jetzt extra sparen!"
+   ],
+   "preis": null,
+   "preise_roh": [],
+   "grundpreis": null,
+   "app_grundpreis": null,
+   "gueltig_hinweis": null,
+   "bild": "https://wez.de/wp-content/uploads/2026/12/KW51_angebotselemente_nature_love.jpg"
+  }
+ ]
+}
