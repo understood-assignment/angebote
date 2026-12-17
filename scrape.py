@@ -179,6 +179,20 @@ def aldi_seite(html, diag):
                 alt = zahl(e.get_text(" "))
             if rabatt is None and t & ALDI_RABATT and not e.find(True):
                 rabatt = zahl(e.get_text(" "))
+        # bekannte Felder aus dem Bericht: tag-cross-price(-strike-label), tag-promo-label
+        durchgestrichen = txt("tag-cross-price-strike-label")
+        if alt is None and durchgestrichen:
+            alt = zahl(durchgestrichen)
+        if alt is not None and preis is not None and alt <= preis:
+            alt = None
+        aktionstexte = []
+        for tid in ("tag-promo-label",) + (("tag-cross-price-label",) if alt is None else ()):
+            t_ = txt(tid)
+            if t_ and t_ != durchgestrichen and t_ not in aktionstexte:
+                aktionstexte.append(t_)
+        if len(diag["aktions_html"]) < 2 and (aktionstexte or durchgestrichen):
+            ps = el.select_one('[data-testid="price-section"]')
+            diag["aktions_html"].append(html_auszug(ps or el, 1200))
         if alt is None and preis is not None and rabatt:
             diag["rabatt_ohne_alt"] += 1
 
@@ -190,7 +204,7 @@ def aldi_seite(html, diag):
         link = el.select_one("a.product-tile__action")
         bild = el.select_one("img[src^=http]")
         bild_url = re.sub(r"wid=\d+", "wid=240", bild["src"]) if bild else None
-        hinweis = ", ".join(f for f in flaggen if f) or None
+        hinweis = ", ".join(f for f in flaggen + aktionstexte if f) or None
         if rabatt and alt is None:
             hinweis = (hinweis + ", " if hinweis else "") + f"-{rabatt:.0f} %"
 
@@ -219,7 +233,7 @@ def aldi_seite(html, diag):
 
 def aldi():
     z("## Aldi")
-    diag = {"testids": Counter(), "ohne_preis": 0, "rabatt_ohne_alt": 0, "ohne_preis_html": []}
+    diag = {"testids": Counter(), "ohne_preis": 0, "rabatt_ohne_alt": 0, "ohne_preis_html": [], "aktions_html": []}
     alle = aldi_seite(abrufen("https://www.aldi-nord.de/angebote.html"), diag)
     z(f"Aktuelle Woche: {len(alle)} Kacheln")
     try:
@@ -244,6 +258,9 @@ def aldi():
         z("- " + kurz_json(a, 500))
     for auszug in diag["ohne_preis_html"]:
         z("Rohes HTML einer Kachel ohne Preis (zur Kontrolle):")
+        z(auszug)
+    for auszug in diag["aktions_html"]:
+        z("Rohes HTML eines Preisbereichs mit Aktionstext (zur Kontrolle):")
         z(auszug)
     return alle
 
@@ -464,11 +481,20 @@ def wez_parsen(html):
         preise = wez_preise(item)
         preis = preise[0][0] if preise else None
         hinweis = None
-        if len(preise) > 1:
+        ae = item.select_one(".apppreis-euro")
+        ac = item.select_one(".apppreis-cent")
+        if ae and ac and ae.get_text(strip=True).isdigit() and ac.get_text(strip=True).isdigit():
             zwei_preise += 1
-            hinweis = f"Zweiter Preis: {preise[1][0]:.2f} (vermutlich mit App)"
+            hinweis = f"App-Preis: {int(ae.get_text(strip=True))},{ac.get_text(strip=True)} €"
+            if app:
+                hinweis += f" ({app})"
         elif app:
             hinweis = app
+        pb = item.select_one(".pbpunkte")
+        if pb and preis is None:
+            euro_pb = item.select(".pbtexteuro")
+            hinweis = ((hinweis + " | ") if hinweis else "") + f"{pb.get_text(strip=True)} Extra°Punkte" + (
+                f" {euro_pb[-1].get_text(strip=True)}" if euro_pb else "")
         if regal:
             hinweis = (hinweis + " | " if hinweis else "") + regal
 
