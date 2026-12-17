@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angebote</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --karte: #fff; --text: #1c1f24; --leise: #626b78; --rand: #dde1e7;
+    --akzent: #1f6feb; --gut: #137a3d; --warn: #b45309;
+    --aldi: #00539f; --lidl: #0050aa; --kaufland: #e10915; --wez: #e8730c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14161a; --karte: #1d2026; --text: #e9ecf1; --leise: #9aa4b2; --rand: #2d323b;
+            --akzent: #5aa2ff; --gut: #4cc47f; --warn: #f0a24a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--rand); padding: 10px 12px; }
+  .zeile { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; max-width: 1200px; margin: 0 auto 8px; }
+  .zeile:last-child { margin-bottom: 0; }
+  h1 { font-size: 1.1rem; margin: 0; flex: 0 0 auto; }
+  #suche { flex: 1 1 200px; min-width: 0; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--rand); border-radius: 10px; background: var(--karte); color: var(--text); }
+  button, select { font: inherit; color: var(--text); background: var(--karte); border: 1px solid var(--rand); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  button[aria-pressed="true"] { background: var(--akzent); border-color: var(--akzent); color: #fff; }
+  button.liste { border-radius: 10px; }
+  #zaehler { color: var(--leise); font-size: .9rem; }
+  main { max-width: 1200px; margin: 0 auto; padding: 12px; }
+  #hinweise p { margin: 0 0 8px; padding: 8px 12px; border-radius: 10px; background: var(--karte); border-left: 4px solid var(--warn); font-size: .9rem; }
+  #raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+  .karte { position: relative; display: flex; flex-direction: column; background: var(--karte); border: 1px solid var(--rand); border-radius: 12px; overflow: hidden; }
+  .karte .bild { aspect-ratio: 4 / 3; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .karte .bild img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .markt { position: absolute; top: 6px; left: 6px; color: #fff; font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+  .m-Aldi { background: var(--aldi); } .m-Lidl { background: var(--lidl); } .m-Kaufland { background: var(--kaufland); } .m-WEZ { background: var(--wez); }
+  .rabatt { position: absolute; top: 6px; right: 6px; background: var(--kaufland); color: #fff; font-size: .75rem; font-weight: 700; padding: 2px 6px; border-radius: 6px; }
+  .inhalt { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
+  .name { font-weight: 600; font-size: .92rem; overflow-wrap: anywhere; }
+  .info { color: var(--leise); font-size: .8rem; overflow-wrap: anywhere; }
+  .preis { font-size: 1.3rem; font-weight: 800; margin-top: auto; }
+  .alt { color: var(--leise); text-decoration: line-through; font-size: .85rem; font-weight: 400; margin-left: 6px; }
+  .grund { color: var(--leise); font-size: .78rem; }
+  .gilt { color: var(--leise); font-size: .78rem; }
+  .hinweis { color: var(--warn); font-size: .78rem; }
+  .unten { display: flex; gap: 6px; padding: 0 10px 10px; }
+  .unten button { flex: 1; border-radius: 8px; }
+  .unten button.drin { background: var(--gut); border-color: var(--gut); color: #fff; }
+  .unten a { align-self: center; color: var(--akzent); font-size: .8rem; }
+  #leer { text-align: center; color: var(--leise); padding: 40px 0; }
+  dialog { width: min(560px, 94vw); max-height: 88vh; border: 1px solid var(--rand); border-radius: 14px; background: var(--karte); color: var(--text); padding: 0; }
+  dialog::backdrop { background: rgba(0,0,0,.5); }
+  .dlg { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .dlg h2 { margin: 0; font-size: 1.1rem; }
+  #listeninhalt { max-height: 55vh; overflow: auto; }
+  .lm { font-weight: 700; margin: 10px 0 4px; }
+  .li { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; border-bottom: 1px solid var(--rand); }
+  .li span.t { flex: 1; overflow-wrap: anywhere; }
+  .li span.p { white-space: nowrap; }
+  .li button { padding: 2px 8px; border-radius: 6px; }
+  .summe { text-align: right; font-weight: 700; padding-top: 6px; }
+  .reihe { display: flex; gap: 8px; flex-wrap: wrap; }
+  .abgelaufen { opacity: .55; }
+</style>
+</head>
+<body>
+<header>
+  <div class="zeile">
+    <h1>🛒 Angebote</h1>
+    <input id="suche" type="search" placeholder="Suchen, z. B. butter, kaffee …" autocomplete="off" aria-label="Suche">
+    <button id="listebtn" class="liste" type="button">Merkliste (<span id="anzahl">0</span>)</button>
+  </div>
+  <div class="zeile" id="maerkte"></div>
+  <div class="zeile">
+    <div id="zeitraum" role="group" aria-label="Zeitraum"></div>
+    <select id="sortierung" aria-label="Sortierung">
+      <option value="relevanz">Sortierung: Markt</option>
+      <option value="preis-auf">Preis aufsteigend</option>
+      <option value="preis-ab">Preis absteigend</option>
+      <option value="rabatt">Größter Rabatt</option>
+      <option value="name">Name A–Z</option>
+    </select>
+    <span id="zaehler"></span>
+  </div>
+</header>
+<main>
+  <div id="hinweise"></div>
+  <div id="raster"></div>
+  <div id="leer" hidden>Nichts gefunden.</div>
+</main>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <h2>Merkliste</h2>
+    <div id="listeninhalt"></div>
+    <div class="reihe">
+      <button id="kopieren" type="button">Kopieren</button>
+      <a id="wa" target="_blank" rel="noopener"><button type="button">An WhatsApp</button></a>
+      <button id="leeren" type="button">Leeren</button>
+      <button id="zu" type="button" style="margin-left:auto">Schließen</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+var MAERKTE = ["Aldi", "Lidl", "Kaufland", "WEZ"];
+var ZEITRAEUME = [["woche", "Diese Woche"], ["naechste", "Nächste Woche"], ["alle", "Alle"]];
+var state = { daten: null, markt: {}, zeit: "woche", sort: "relevanz", q: "", liste: {} };
+var SPEICHER = "angebote-merkliste-v1";
+
+/* ---------- Hilfsfunktionen ---------- */
+function faltung(s) {
+  /* ä/ae, ö/oe, ü/ue, ß/ss werden gleich behandelt: "apfel", "aepfel" und "äpfel" finden alle dasselbe */
+  return String(s || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u");
+}
+function eur(n) { return n == null ? "" : n.toFixed(2).replace(".", ",") + " €"; }
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function iso(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function kurzdatum(s) { var p = s.split("-"); return p[2] + "." + p[1] + "."; }
+function wochentag(s) { return ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"][new Date(s + "T12:00:00").getDay()]; }
+
+/* Sonntag zaehlt zur kommenden Woche (Montag als Bezug) */
+function montag() {
+  var d = new Date(); d.setHours(12, 0, 0, 0);
+  var w = d.getDay();
+  d.setDate(d.getDate() + (w === 0 ? 1 : 1 - w));
+  return d;
+}
+function fenster(zeit) {
+  var m = montag(), sa = new Date(m); sa.setDate(m.getDate() + 5);
+  var heute = new Date(); heute.setHours(12, 0, 0, 0);
+  var von, bis;
+  if (zeit === "woche") { von = iso(heute > m ? heute : m); bis = iso(sa); return function (a) { return a.bis >= von && a.von <= bis; }; }
+  if (zeit === "naechste") { var m2 = new Date(m); m2.setDate(m.getDate() + 7); var sa2 = new Date(m2); sa2.setDate(m2.getDate() + 5);
+    return function (a) { return a.von > iso(sa) && a.von <= iso(sa2) || (a.von <= iso(m2) && a.bis >= iso(m2)); }; }
+  return function () { return true; };
+}
+function rabattProzent(a) {
+  if (a.preis == null || !a.alt || a.alt <= a.preis) return 0;
+  return Math.round((1 - a.preis / a.alt) * 100);
+}
+
+/* ---------- Merkliste ---------- */
+function ladeListe() {
+  try { var r = localStorage.getItem(SPEICHER); if (r) state.liste = JSON.parse(r) || {}; } catch (e) { state.liste = {}; }
+}
+function speichereListe() {
+  try { localStorage.setItem(SPEICHER, JSON.stringify(state.liste)); } catch (e) { /* Speicher nicht verfuegbar: Liste gilt nur bis zum Neuladen */ }
+}
+function umschalten(a) {
+  if (state.liste[a.id]) delete state.liste[a.id];
+  else state.liste[a.id] = { id: a.id, markt: a.markt, name: a.name, info: a.info, preis: a.preis, bis: a.bis };
+  speichereListe(); zeichneAlles();
+}
+function listenText() {
+  var gruppen = {}, zeilen = [];
+  Object.keys(state.liste).forEach(function (k) { var x = state.liste[k]; (gruppen[x.markt] = gruppen[x.markt] || []).push(x); });
+  MAERKTE.forEach(function (m) {
+    if (!gruppen[m]) return;
+    zeilen.push(m + ":");
+    gruppen[m].forEach(function (x) { zeilen.push("- " + x.name + (x.preis != null ? " – " + eur(x.preis) : "") + (x.bis ? " (bis " + kurzdatum(x.bis) + ")" : "")); });
+    zeilen.push("");
+  });
+  return zeilen.join("\n").trim();
+}
+function zeichneListe() {
+  var c = document.getElementById("listeninhalt");
+  c.textContent = "";
+  var gruppen = {}, gesamt = 0, n = 0;
+  Object.keys(state.liste).forEach(function (k) { var x = state.liste[k]; (gruppen[x.markt] = gruppen[x.markt] || []).push(x); n++; });
+  if (!n) { c.appendChild(el("p", "info", "Noch nichts drauf. Auf einer Karte „Merken“ drücken.")); }
+  MAERKTE.forEach(function (m) {
+    if (!gruppen[m]) return;
+    c.appendChild(el("div", "lm", m));
+    var summe = 0;
+    gruppen[m].forEach(function (x) {
+      var z = el("div", "li");
+      z.appendChild(el("span", "t", x.name));
+      z.appendChild(el("span", "p", x.preis != null ? eur(x.preis) : "–"));
+      var b = el("button", null, "✕"); b.type = "button"; b.setAttribute("aria-label", "Entfernen");
+      b.onclick = function () { delete state.liste[x.id]; speichereListe(); zeichneAlles(); };
+      z.appendChild(b); c.appendChild(z);
+      if (x.preis != null) summe += x.preis;
+    });
+    c.appendChild(el("div", "summe", "Summe " + m + ": " + eur(summe)));
+    gesamt += summe;
+  });
+  if (n) c.appendChild(el("div", "summe", "Gesamt: " + eur(gesamt)));
+  document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent(listenText());
+}
+
+/* ---------- Anzeige ---------- */
+function gefiltert() {
+  var passt = fenster(state.zeit);
+  var woerter = faltung(state.q).split(/\s+/).filter(Boolean);
+  var liste = state.daten.angebote.filter(function (a) {
+    if (!state.markt[a.markt]) return false;
+    if (!passt(a)) return false;
+    if (woerter.length) {
+      var heu = faltung([a.name, a.info, a.beschr, a.kat].join(" "));
+      for (var i = 0; i < woerter.length; i++) if (heu.indexOf(woerter[i]) < 0) return false;
+    }
+    return true;
+  });
+  var rang = function (a) { return MAERKTE.indexOf(a.markt); };
+  var cmpName = function (a, b) { return a.name.localeCompare(b.name, "de"); };
+  var s = state.sort;
+  liste.sort(function (a, b) {
+    if (s === "preis-auf" || s === "preis-ab") {
+      if (a.preis == null && b.preis == null) return cmpName(a, b);
+      if (a.preis == null) return 1; if (b.preis == null) return -1;
+      return (s === "preis-auf" ? 1 : -1) * (a.preis - b.preis);
+    }
+    if (s === "rabatt") return (rabattProzent(b) - rabattProzent(a)) || cmpName(a, b);
+    if (s === "name") return cmpName(a, b);
+    return (rang(a) - rang(b)) || cmpName(a, b);
+  });
+  return liste;
+}
+function karte(a) {
+  var k = el("div", "karte");
+  var heute = iso(new Date());
+  if (a.bis < heute) k.className += " abgelaufen";
+  var bild = el("div", "bild");
+  if (a.bild) {
+    var img = document.createElement("img");
+    img.loading = "lazy"; img.alt = ""; img.referrerPolicy = "no-referrer";
+    img.onerror = function () { img.remove(); };
+    img.src = a.bild; bild.appendChild(img);
+  }
+  k.appendChild(bild);
+  k.appendChild(el("span", "markt m-" + a.markt, a.markt));
+  var p = rabattProzent(a);
+  if (p >= 5) k.appendChild(el("span", "rabatt", "−" + p + " %"));
+  var inh = el("div", "inhalt");
+  inh.appendChild(el("div", "name", a.name));
+  if (a.info) inh.appendChild(el("div", "info", a.info));
+  var pr = el("div", "preis", a.preis != null ? eur(a.preis) : "Preis siehe Prospekt");
+  if (a.preis == null) pr.style.fontSize = ".9rem";
+  if (a.alt) pr.appendChild(el("span", "alt", eur(a.alt)));
+  inh.appendChild(pr);
+  if (a.grund) inh.appendChild(el("div", "grund", a.grund));
+  if (a.hinweis) inh.appendChild(el("div", "hinweis", a.hinweis));
+  inh.appendChild(el("div", "gilt", wochentag(a.von) + " " + kurzdatum(a.von) + " – " + wochentag(a.bis) + " " + kurzdatum(a.bis)));
+  k.appendChild(inh);
+  var unten = el("div", "unten");
+  var b = el("button", state.liste[a.id] ? "drin" : "", state.liste[a.id] ? "✓ Gemerkt" : "+ Merken");
+  b.type = "button"; b.onclick = function () { umschalten(a); };
+  unten.appendChild(b);
+  if (a.link && /^https:\/\//.test(a.link)) {
+    var l = el("a", null, "Seite"); l.href = a.link; l.target = "_blank"; l.rel = "noopener noreferrer"; unten.appendChild(l);
+  }
+  k.appendChild(unten);
+  return k;
+}
+function zeichneRaster() {
+  var raster = document.getElementById("raster");
+  var liste = gefiltert();
+  raster.textContent = "";
+  var teil = document.createDocumentFragment();
+  liste.slice(0, 600).forEach(function (a) { teil.appendChild(karte(a)); });
+  raster.appendChild(teil);
+  document.getElementById("leer").hidden = liste.length > 0;
+  document.getElementById("zaehler").textContent = liste.length + " Angebote" + (liste.length > 600 ? " (die ersten 600 – bitte Suche nutzen)" : "");
+}
+function zeichneAlles() {
+  document.getElementById("anzahl").textContent = Object.keys(state.liste).length;
+  zeichneRaster(); zeichneListe();
+}
+function zeichneFilter() {
+  var m = document.getElementById("maerkte"); m.textContent = "";
+  MAERKTE.forEach(function (name) {
+    var info = state.daten.maerkte[name] || {};
+    var b = el("button", null, name + (info.anzahl != null ? " (" + info.anzahl + ")" : ""));
+    b.type = "button"; b.setAttribute("aria-pressed", state.markt[name] ? "true" : "false");
+    b.onclick = function () { state.markt[name] = !state.markt[name]; b.setAttribute("aria-pressed", state.markt[name] ? "true" : "false"); zeichneRaster(); };
+    m.appendChild(b);
+  });
+  var z = document.getElementById("zeitraum"); z.textContent = "";
+  ZEITRAEUME.forEach(function (t) {
+    var b = el("button", null, t[1]); b.type = "button"; b.setAttribute("aria-pressed", state.zeit === t[0] ? "true" : "false");
+    b.onclick = function () { state.zeit = t[0]; zeichneFilter(); zeichneRaster(); };
+    z.appendChild(b); z.appendChild(document.createTextNode(" "));
+  });
+}
+function zeichneHinweise() {
+  var h = document.getElementById("hinweise"); h.textContent = "";
+  var d = state.daten;
+  MAERKTE.forEach(function (m) {
+    var i = d.maerkte[m];
+    if (!i) { h.appendChild(el("p", null, m + ": keine Daten.")); return; }
+    if (i.status !== "ok") h.appendChild(el("p", null, m + ": Abruf fehlgeschlagen" + (i.meldung ? " (" + i.meldung + ")" : "") + " – zeige ältere Angebote, falls vorhanden."));
+  });
+  var alter = (Date.now() - new Date(d.erstellt).getTime()) / 86400000;
+  if (alter > 4) h.appendChild(el("p", null, "Daten sind " + Math.floor(alter) + " Tage alt (Stand " + d.erstellt.slice(0, 10) + ")."));
+}
+
+/* ---------- Start ---------- */
+function start() {
+  ladeListe();
+  MAERKTE.forEach(function (m) { state.markt[m] = true; });
+  document.getElementById("suche").addEventListener("input", function (e) { state.q = e.target.value; zeichneRaster(); });
+  document.getElementById("sortierung").addEventListener("change", function (e) { state.sort = e.target.value; zeichneRaster(); });
+  var dlg = document.getElementById("dlg");
+  document.getElementById("listebtn").onclick = function () { zeichneListe(); dlg.showModal(); };
+  document.getElementById("zu").onclick = function () { dlg.close(); };
+  document.getElementById("leeren").onclick = function () { state.liste = {}; speichereListe(); zeichneAlles(); };
+  document.getElementById("kopieren").onclick = function (e) {
+    var b = e.target, t = listenText();
+    var fertig = function () { b.textContent = "Kopiert ✓"; setTimeout(function () { b.textContent = "Kopieren"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(fertig, function () { b.textContent = "Nicht möglich"; });
+    else b.textContent = "Nicht möglich";
+  };
+  fetch("data/angebote.json", { cache: "no-cache" }).then(function (r) {
+    if (!r.ok) throw new Error("HTTP " + r.status); return r.json();
+  }).then(function (d) {
+    state.daten = d;
+    /* Alte Eintraege der Merkliste, die nicht mehr existieren, bleiben bewusst stehen (Preis zum Merk-Zeitpunkt). */
+    zeichneFilter(); zeichneHinweise(); zeichneAlles();
+  }).catch(function (e) {
+    var h = document.getElementById("hinweise");
+    h.appendChild(el("p", null, "Daten konnten nicht geladen werden (" + e.message + "). Wurde der Abruf schon einmal gestartet?"));
+  });
+}
+start();
+</script>
+</body>
+</html>
